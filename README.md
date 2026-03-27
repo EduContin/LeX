@@ -41,3 +41,4 @@ Executa o compilador sobre testes de cobertura:
 ```bash
 python3 validate_requirements.py --target compiler.py
 ```
+
